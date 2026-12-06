@@ -13,6 +13,7 @@
 .navigation a:hover { background: var(--color-surface-muted); }
 .avatar { display: block; flex-shrink: 0; }
 .login { margin-left: auto; font-weight: 700; }
+.header { view-transition-name: site-header; }
 .header a:focus-visible,.header input:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 4px; }
 @media(max-width:1100px) { .header { gap: 16px; padding: 0 24px; } .navigation { gap: 4px; } .navigation a { padding-inline: 8px; } .search { width: 210px; } }
 @media(max-width:900px) { .navigation,.search,.avatar,.login { display: none; } .header { justify-content: space-between; } .brand { margin-right: auto; } }

@@ -8,7 +8,7 @@
 .stepper li:nth-child(3) span { text-align: right; }
 .stepper i { display: block; height: 6px; border-radius: 3px; background: #cfe6f6; }
 .stepper .reached { color: var(--ink); font-weight: 600; }
-.stepper .reached i { background: var(--slate); }
+
 
 .form { display: flex; flex-direction: column; gap: 20px; }
 .form h1, .panel > h1 { font-size: 28px; line-height: 34px; font-weight: 800; overflow-wrap: anywhere; }
@@ -115,7 +115,7 @@
 .stepper { gap:6px; }
 .stepper li { font-size:13px; line-height:16px; }
 .stepper i { height:8px; border-radius:6px; background:#cfe6f6; }
-.stepper .reached i { background:#2563ae; }
+
 .field { gap:6px; font-weight:700; }
 .field input { height:47px; padding:14px 16px; border:0; border-radius:16px; background:var(--color-input); box-shadow:var(--shadow-inset); font-weight:600; }
 .methods label { padding:18px; min-height:148px; border:0; border-radius:20px; background:var(--background); box-shadow:var(--shadow-paper); gap:2px; }
@@ -142,7 +142,9 @@
 
 .calloutPhone { left:260px; max-width:240px; white-space:normal; }
 
-.stepper i { transition:background-color var(--motion-layout) var(--ease-out); }
+.stepper i { position:relative; overflow:hidden; }
+.stepper i::after { content:''; position:absolute; inset:0; background:#2563ae; transform:scaleX(0); transform-origin:left; transition:transform 400ms var(--ease-out); }
+.stepper .reached i::after { transform:scaleX(1); }
 .panel > .form { animation:step-in var(--motion-layout) var(--ease-out); }
 .scanRing span,.summary dd,.drains strong { font-variant-numeric:tabular-nums; }
 .methods label:hover:not(.selected) { background:var(--color-surface); }

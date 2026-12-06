@@ -106,6 +106,10 @@ a {
 /* Chrome ignores the ::-webkit-scrollbar rules above once scrollbar-color is set, so only Firefox gets it. */
 @supports not selector(::-webkit-scrollbar) { html { scrollbar-width: thin; scrollbar-color: #8ec2ea transparent; } }
 picture { display: contents; }
+[tabindex="-1"]:focus { outline: none; }
+@view-transition { navigation: auto; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: var(--motion-data); animation-timing-function: var(--ease-out); }
+@media (prefers-reduced-motion: reduce) { ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; } }
 button,input,select,textarea { font-family: inherit; }
 button { cursor: pointer; } button:disabled { cursor: not-allowed; opacity:.6; }
 
