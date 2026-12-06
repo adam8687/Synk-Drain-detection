@@ -226,12 +226,9 @@
 .emergencyContactActions { display: flex; flex-wrap: wrap; gap: 8px; }
 .emergencyContactResume { flex-basis: 100%; }
 
-.livePage { background: #e6eff1; }
 .livePage .content { padding: 0 0 40px; }
 .visualFrame { position: relative; isolation: isolate; display: flex; flex-direction: column; gap: inherit; padding: 24px 32px 42px; overflow: hidden; }
 .frameWaves { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
-.frameWaves > div { position: absolute; }
-.frameWaves > div:first-child { top: -44.44px; }
 .supplement,.recordingLinks { margin-inline: 32px; }
 .recordingLinks { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
 .longDuration strong { font-size: clamp(36px, 4vw, 64px); }
@@ -262,9 +259,4 @@
   .supplement,.recordingLinks { margin-inline: 16px; }
   .historyChart svg text { font-size: 22px; }
   .drainTime strong { font-size: clamp(36px, 11vw, 64px); }
-}
-
-.livePage nav[aria-label="Main navigation"] a[href="/alerts"] { display: none; }
-@media (min-width: 901px) {
-  .livePage > header a[aria-label="Synk home"] img { height: 66px; }
 }

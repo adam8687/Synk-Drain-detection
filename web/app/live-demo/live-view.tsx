@@ -217,7 +217,7 @@ export default function LiveView({ initialFixture = '', initialRecord = '', init
               {outsideReference && <p className={styles.measurementNote}>Showing sensor distance because the latest valid echo falls outside the {emptyReference} mm empty-sink reference.</p>}
               {showDrainSummary ? <div className={styles.testBody}>
                 <figure className={styles.tube}>
-                  <DesignAsset file="f4251.svg" />
+                  <DesignAsset file="f4251.svg" animated />
                   <figcaption className={styles.caption}>{lastCycle ? 'Water level illustration' : 'Starting level illustration'}</figcaption>
                 </figure>
                 <dl className={styles.drainSummary}>
@@ -264,7 +264,7 @@ export default function LiveView({ initialFixture = '', initialRecord = '', init
             </section>
             <section className={styles.card}>
               <h2>Where this sensor sits</h2>
-              <div className={styles.cutaway}><DesignAsset file="adace.svg" /></div>
+              <div className={styles.cutaway}><DesignAsset file="adace.svg" animated /></div>
               <p className={styles.placement}>{fixtureName === 'Live view' ? 'Select a fixture to see its location.' : fixtureName}</p>
             </section>
             <section className={styles.card} aria-labelledby="activity-title">
